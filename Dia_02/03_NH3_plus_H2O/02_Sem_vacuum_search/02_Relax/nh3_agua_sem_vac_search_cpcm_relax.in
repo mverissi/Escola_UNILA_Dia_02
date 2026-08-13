@@ -1,0 +1,7 @@
+! LibXC(BLYP) DEF2-SVP TightSCF TightOpt D3 CPCM(water) 
+
+%geom
+    MaxIter    500
+end
+
+* xyzfile 0 1 nh3_solvator.solvator.xyz

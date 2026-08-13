@@ -1,0 +1,12 @@
+! LibXC(BLYP) DEF2-SVP TightSCF D3 MORead NoIter 
+
+%moinp "nh3_vacuo_relax.gbw"
+
+%loc
+   LocMet       PM
+   Occ          true
+   Virt         false
+   T_Core       -1e5
+end
+
+* xyzfile 0 1 nh3_vacuo_relax.xyz
